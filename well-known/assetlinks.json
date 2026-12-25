@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "dev.pages.maounavoyages_dz.twa",
+    "sha256_cert_fingerprints": ["D5:CF:5F:1F:04:80:1F:25:E1:83:03:ED:EA:77:0D:7C:A5:11:4E:11:73:9B:3B:EA:B6:D2:D1:82:60:94:5E:DF"]
+  }
+}]
